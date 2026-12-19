@@ -1,0 +1,11 @@
+name: Validate StudyFlow
+on: [push, pull_request]
+jobs:
+  static-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: node --check app.js
+      - run: node -e "const fs=require('fs'); for(const f of ['index.html','styles.css','app.js','README.md']) if(!fs.existsSync(f)) throw new Error('Missing '+f); console.log('StudyFlow static checks passed')"

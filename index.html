@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="StudyFlow is a focused, offline-first study planner.">
+  <title>StudyFlow — Plan less, learn more</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar"><div class="brand"><span class="brand-mark">S</span><span>study<span>flow</span></span></div><div class="today" id="todayLabel"></div></header>
+    <section class="hero"><div><p class="kicker">FOCUS SYSTEM / 01</p><h1>Make room for<br><em>deep work.</em></h1><p class="lede">A calm study planner that turns a big goal into the next small, timed action.</p></div><div class="streak"><strong id="streakValue">0</strong><span>day streak</span><small>Keep showing up.</small></div></section>
+    <section class="grid">
+      <div class="card plan-card"><div class="card-head"><div><p class="kicker">TODAY'S PLAN</p><h2>Next actions</h2></div><button id="clearDone" class="ghost">Reset done</button></div><form id="taskForm" class="task-form"><input id="taskInput" required maxlength="90" placeholder="What needs your attention?" aria-label="New task"><select id="timeInput" aria-label="Minutes"><option value="25">25 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option></select><button class="primary">Add task</button></form><div id="taskList" class="task-list"></div></div>
+      <aside class="card focus-card"><p class="kicker">FOCUS TIMER</p><div class="timer" id="timer">25:00</div><p id="timerStatus">Ready for a focused block.</p><div class="timer-actions"><button id="startTimer" class="primary">Start focus</button><button id="resetTimer" class="ghost">Reset</button></div><div class="timer-note">Put your phone away. One task, one block.</div></aside>
+      <div class="card progress-card"><div class="card-head"><div><p class="kicker">MOMENTUM</p><h2>Progress this week</h2></div><span id="progressPercent" class="percent">0%</span></div><div class="bar"><span id="progressBar"></span></div><div class="progress-meta"><span id="progressText">0 of 0 tasks complete</span><span>Small wins compound.</span></div><div class="days" id="dayDots"></div></div>
+      <aside class="card tip-card"><span class="tip-icon">✦</span><p class="kicker">STUDY NOTE</p><h2>End with a recall.</h2><p>Before you stop, write three things you can remember without looking. Retrieval beats rereading.</p></aside>
+    </section>
+    <footer>STUDYFLOW · PRIVATE BY DEFAULT · SAVED IN THIS BROWSER</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
